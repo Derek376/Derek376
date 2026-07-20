@@ -22,7 +22,7 @@ Full-stack developer in Ireland — I build and deploy end-to-end apps: APIs, da
 
 ## 🚀 Projects
 
-🛒 **[E-Shop](https://github.com/Derek376/react-ecom)** · [API](https://github.com/Derek376/sb-ecom) · [Swagger](https://sb-ecom-s41k.onrender.com/swagger-ui/index.html) · _Vercel link_  
+🛒 **[E-Shop](https://github.com/Derek376/react-ecom)** · [API](https://github.com/Derek376/sb-ecom) · [Swagger](https://sb-ecom-s41k.onrender.com/swagger-ui/index.html) · [_Vercel link_](https://react-ecom-zeta.vercel.app/)  
 Ecommerce storefront + REST API (auth, cart, checkout, admin/seller).  
 `React` `Vite` `Redux` `Tailwind` · `Java 21` `Spring Boot` `JWT` `PostgreSQL` `Stripe` `Docker`  
 ☁️ Vercel · Render · Neon
