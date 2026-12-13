@@ -1,6 +1,6 @@
 # Hello there 👋
 
-**UCD MSc Computer Science (Conversion) student in UCD — building and shipping full-stack apps**
+**UCD MSc Computer Science student in UCD — building and shipping full-stack apps**
 
 - ☕ I use daily: `.java` ,  `.js` , `.py` , `Spring Boot` , `React` , `PostgreSQL`
 - 🌱 Currently diving deeper into backend development & cloud deploy
